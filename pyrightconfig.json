@@ -1,0 +1,11 @@
+{
+  "venvPath": "/home/rootvw/Documents/js_folder/AI-Bridge/backend",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "extraPaths": ["backend"]
+    }
+  ]
+}

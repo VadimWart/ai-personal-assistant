@@ -1,0 +1,15 @@
+{
+  "name": "ai-personal-assistant-root",
+  "version": "1.0.0",
+  "scripts": {
+    "front": "npm run front --prefix frontend",
+    "back": "cd backend && uv run uvicorn main:app --reload --port 8009",
+    "dev": "concurrently \"npm run front\" \"npm run back\"",
+    "docker": "docker compose up -d",
+    "docker-build": "docker compose build",
+    "docker-down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

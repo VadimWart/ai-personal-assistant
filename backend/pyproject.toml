@@ -1,0 +1,39 @@
+[project]
+name = "ai-personal-assistant"
+version = "0.2.0"
+description = "AI Personal Assistant — FastAPI Backend"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # Web Framework
+    "fastapi>=0.128.0",
+    "uvicorn>=0.40.0",
+    "python-multipart>=0.0.20",
+
+    # AI
+    "google-genai>=1.57.0",
+
+    # Database
+    "sqlalchemy>=2.0.45",
+    "psycopg2-binary>=2.9.10",
+    "alembic>=1.13.3",
+
+    # Vector DB
+    "chromadb>=0.6.0",
+
+    # PDF Processing
+    "pymupdf>=1.25.0",
+
+    # Config
+    "python-dotenv>=1.2.1",
+    "pydantic-settings>=2.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+    "pytest-html>=4.2.0",
+    "reportlab>=4.4.10",
+]
